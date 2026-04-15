@@ -1,0 +1,546 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/cpu/project1/testbench
+T_opt
+!s110 1743784652
+VO:`f>1;0`1R<MZcO=KomB0
+Z1 04 2 4 work tb fast 0
+=6-9c2dcd0d1d54-67f00acc-133-4a9c
+Z2 o-quiet -auto_acc_if_foreign -work work +acc
+Z3 tCvgOpt 0
+n@_opt
+Z4 OL;O;2020.4;71
+T_opt1
+!s110 1743777321
+Vhj8b`B_aWWoak7Blokb[X0
+R1
+=1-9c2dcd0d1d54-67efee29-1e-17a8
+o-quiet -auto_acc_if_foreign -work work
+R3
+n@_opt1
+R4
+R0
+T_opt2
+!s110 1743354867
+VT>EF:6al7=M13Fm;[Y]0g3
+R1
+=2-9c2dcd0d1d54-67e97bf2-278-5660
+R2
+R3
+n@_opt2
+R4
+R0
+vadder
+Z5 !s110 1743784646
+!i10b 1
+!s100 F4=mYKGlL9oENJQoCNT^K1
+Z6 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I43We0A[UeA4DaLLL`bW0^2
+Z7 dD:/cpu_risc_v/my_pipeline_project/tb
+Z8 w1743169591
+8D:/cpu_risc_v/my_pipeline_project/adder.v
+FD:/cpu_risc_v/my_pipeline_project/adder.v
+!i122 552
+L0 1 9
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z11 !s108 1743784646.000000
+!s107 D:/cpu_risc_v/my_pipeline_project/adder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/adder.v|
+!i113 0
+Z12 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+vcontrol
+Z13 !s110 1743784645
+!i10b 1
+!s100 0VDkgE_eVmHI7QdlKEk^F0
+R6
+I?Cg:T^UZmkdcTOHR<hlRA0
+R7
+Z14 w1743334692
+8D:/cpu_risc_v/my_pipeline_project/3_control.v
+FD:/cpu_risc_v/my_pipeline_project/3_control.v
+!i122 544
+L0 2 212
+R9
+R10
+r1
+!s85 0
+31
+Z15 !s108 1743784645.000000
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/3_control.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/3_control.v|
+!i113 0
+R12
+R3
+vdata2regs
+R5
+!i10b 1
+!s100 eIN_@1Nlk7T`L[3E2QH8i0
+R6
+I]aMIBhj<KSVnLImjK]B5M1
+R7
+R14
+8D:/cpu_risc_v/my_pipeline_project/5_data2regs.v
+FD:/cpu_risc_v/my_pipeline_project/5_data2regs.v
+!i122 551
+L0 1 105
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/5_data2regs.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/5_data2regs.v|
+!i113 0
+R12
+R3
+vdata_mem
+R13
+!i10b 1
+!s100 8ne_;:jU``^FAIcG1UmXk1
+R6
+IKB9UMPo]Rlg__1YWU]2eB1
+R7
+w1743783743
+8D:/cpu_risc_v/my_pipeline_project/5_data_mem.v
+FD:/cpu_risc_v/my_pipeline_project/5_data_mem.v
+!i122 550
+L0 27 96
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:/cpu_risc_v/my_pipeline_project/5_data_mem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/5_data_mem.v|
+!i113 0
+R12
+R3
+vdecoder2execute
+R13
+!i10b 1
+!s100 oT[:AbSamjL9GZW5nOVlQ0
+R6
+IhAaSo9cnNieB^mdFX`kOO2
+R7
+R8
+8D:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v
+FD:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v
+!i122 545
+L0 3 234
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v|
+!i113 0
+R12
+R3
+vdff_set
+R5
+!i10b 1
+!s100 Bzo<AoWaS2eHf5;X9m_QB2
+R6
+IY4EB=C^oBZ_82enl5U2z42
+R7
+R8
+8D:/cpu_risc_v/my_pipeline_project/dff_set.v
+FD:/cpu_risc_v/my_pipeline_project/dff_set.v
+!i122 553
+L0 2 21
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/dff_set.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/dff_set.v|
+!i113 0
+R12
+R3
+vex
+R13
+!i10b 1
+!s100 >bd]YVnB^D[G<A_1hKzf>2
+R6
+I390bkG1EIki2@hl2G2>Q63
+R7
+R8
+8D:/cpu_risc_v/my_pipeline_project/4_ex.v
+FD:/cpu_risc_v/my_pipeline_project/4_ex.v
+!i122 548
+L0 2 165
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/4_ex.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/4_ex.v|
+!i113 0
+R12
+R3
+vex2data_mem
+R13
+!i10b 1
+!s100 ;b@TI8XPdf<SebFG507lh3
+R6
+IeCFCHDG4Sa3;1nf]GjYH]1
+R7
+w1743351331
+8D:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v
+FD:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v
+!i122 549
+L0 2 173
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v|
+!i113 0
+R12
+R3
+vfetch
+R13
+!i10b 1
+!s100 23AR1H>FKk=?k`N>FSDj:1
+R6
+InMQb2Bj<eV01E00W7L@3Z0
+R7
+Z16 w1743525485
+8D:/cpu_risc_v/my_pipeline_project/2_fetch.v
+FD:/cpu_risc_v/my_pipeline_project/2_fetch.v
+!i122 542
+L0 2 47
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/2_fetch.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/2_fetch.v|
+!i113 0
+R12
+R3
+vhazard_unit
+R5
+!i10b 1
+!s100 dR7F48jEaHEOjD4LoUZEc0
+R6
+IO8H0?66fUOEQBmSA6j?mA2
+R7
+w1743776632
+8D:/cpu_risc_v/my_pipeline_project/hazard_unit.v
+FD:/cpu_risc_v/my_pipeline_project/hazard_unit.v
+!i122 554
+L0 1 124
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/hazard_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/hazard_unit.v|
+!i113 0
+R12
+R3
+vimm_extend
+R13
+!i10b 1
+!s100 go:P<4`08aZ:<cFU=4M@a0
+R6
+IB3fdZLmoD[ZXz4VNeoRYV3
+R7
+w1743776776
+8D:/cpu_risc_v/my_pipeline_project/3_imm_extend.v
+FD:/cpu_risc_v/my_pipeline_project/3_imm_extend.v
+!i122 546
+L0 2 16
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/3_imm_extend.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/3_imm_extend.v|
+!i113 0
+R12
+R3
+vinst_mem
+R13
+!i10b 1
+!s100 lXUDAzo5[anPlRg:X7N3J2
+R6
+IMI[U@`zl6WjlCFid0`_On1
+R7
+R16
+8D:/cpu_risc_v/my_pipeline_project/2_inst_mem.v
+FD:/cpu_risc_v/my_pipeline_project/2_inst_mem.v
+!i122 543
+L0 1 27
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:/cpu_risc_v/my_pipeline_project/2_inst_mem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/2_inst_mem.v|
+!i113 0
+R12
+R3
+vload_save_unit
+R5
+!i10b 1
+!s100 c_UcZL==>ATU5Ea?XE0:92
+R6
+IML[DOTnUKahOfl5>nd=l42
+R7
+R16
+8D:/cpu_risc_v/my_pipeline_project/load_save_unit.v
+FD:/cpu_risc_v/my_pipeline_project/load_save_unit.v
+!i122 555
+L0 2 73
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/load_save_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/load_save_unit.v|
+!i113 0
+R12
+R3
+vmux_2to1
+R5
+!i10b 1
+!s100 T;NLd2oIEkB2LK_goL<;m1
+R6
+IROTASeZGY=<1LJdMm?ZKA3
+R7
+R8
+8D:/cpu_risc_v/my_pipeline_project/mux_2to1.v
+FD:/cpu_risc_v/my_pipeline_project/mux_2to1.v
+!i122 556
+L0 1 8
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/mux_2to1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/mux_2to1.v|
+!i113 0
+R12
+R3
+vmux_4to1
+R5
+!i10b 1
+!s100 U9fR1__V@LV`S_laCYXI[2
+R6
+IaNcNKl63<QC1Qz_`kUM5o3
+R7
+R8
+8D:/cpu_risc_v/my_pipeline_project/mux_4to1.v
+FD:/cpu_risc_v/my_pipeline_project/mux_4to1.v
+!i122 557
+L0 1 20
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/mux_4to1.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/mux_4to1.v|
+!i113 0
+R12
+R3
+vmy_pipeline_project
+R5
+!i10b 1
+!s100 2n2Q1o9bh_1E7GB9VmdC;0
+R6
+IMi`GZL@Hl@;V2VX_38O152
+R7
+w1743350752
+8D:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v
+FD:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v
+!i122 558
+L0 1 302
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v|
+!i113 0
+R12
+R3
+vpc_plus_4_unit
+R5
+!i10b 1
+!s100 R?^=lSE7aJWgni?8b7jHX2
+R6
+ITmUOEod2J5N4aEB^?zR`[3
+R7
+w1743234825
+8D:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v
+FD:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v
+!i122 559
+L0 1 35
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 D:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v|
+!i113 0
+R12
+R3
+vprogram_counter
+R13
+!i10b 1
+!s100 I1WbEg?eDGD[EZTe?DD;L2
+R6
+IZRT_26_NEk8O<=:CnmY?S3
+R7
+R16
+8D:/cpu_risc_v/my_pipeline_project/1_program_counter.v
+FD:/cpu_risc_v/my_pipeline_project/1_program_counter.v
+!i122 541
+L0 1 48
+R9
+R10
+r1
+!s85 0
+31
+Z17 !s108 1743784644.000000
+!s107 D:/cpu_risc_v/my_pipeline_project/1_program_counter.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/1_program_counter.v|
+!i113 0
+R12
+R3
+vreader
+Z18 !s110 1743784647
+!i10b 1
+!s100 o:JMX>miY6XSnY`WcOA<E3
+R6
+I1cLCj<NZDHPYTYaZJ9[KH3
+R7
+R14
+8D:/cpu_risc_v/my_pipeline_project/reader.v
+FD:/cpu_risc_v/my_pipeline_project/reader.v
+!i122 560
+L0 1 72
+R9
+R10
+r1
+!s85 0
+31
+Z19 !s108 1743784647.000000
+!s107 D:/cpu_risc_v/my_pipeline_project/reader.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/reader.v|
+!i113 0
+R12
+R3
+vregs
+R13
+!i10b 1
+!s100 N8YK1_ESA=d2JN>?lXdJE1
+R6
+IKLUQJ^E[dme2h2kJO`TMj2
+R7
+R14
+8D:/cpu_risc_v/my_pipeline_project/3_regs.v
+FD:/cpu_risc_v/my_pipeline_project/3_regs.v
+!i122 547
+L0 2 63
+R9
+R10
+r1
+!s85 0
+31
+R15
+!s107 D:\cpu_risc_v\my_pipeline_project\defines.v|D:/cpu_risc_v/my_pipeline_project/3_regs.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/3_regs.v|
+!i113 0
+R12
+R3
+vsoc
+R18
+!i10b 1
+!s100 <LnC][Q9ZWYfbIH]M6ZaS3
+R6
+I4RNcP>zP4iXObQ^ak9A6T3
+R7
+R14
+8D:/cpu_risc_v/my_pipeline_project/soc.v
+FD:/cpu_risc_v/my_pipeline_project/soc.v
+!i122 561
+L0 1 47
+R9
+R10
+r1
+!s85 0
+31
+R19
+!s107 D:/cpu_risc_v/my_pipeline_project/soc.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/cpu_risc_v/my_pipeline_project/soc.v|
+!i113 0
+R12
+R3
+vtb
+!s110 1743784644
+!i10b 1
+!s100 X5OWf`R_]60e:jN0MT8jC2
+R6
+I3ljfhjf@ZKJ=LA8SUoGb72
+R7
+w1743784638
+8D:\cpu_risc_v\my_pipeline_project\tb\tb.v
+FD:\cpu_risc_v\my_pipeline_project\tb\tb.v
+!i122 540
+L0 1 64
+R9
+R10
+r1
+!s85 0
+31
+R17
+!s107 D:\cpu_risc_v\my_pipeline_project\tb\tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\cpu_risc_v\my_pipeline_project\tb\tb.v|
+!i113 0
+R12
+R3

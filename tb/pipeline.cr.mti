@@ -1,0 +1,303 @@
+D:/cpu_risc_v/my_pipeline_project/tb/tb.v {1 {vlog -work work -vopt -stats=none {D:\cpu_risc_v\my_pipeline_project\tb\tb.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/reader.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/reader.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module reader
+
+Top level modules:
+	reader
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/dff_set.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/dff_set.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dff_set
+
+Top level modules:
+	dff_set
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/3_regs.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/3_regs.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module regs
+
+Top level modules:
+	regs
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/3_control.v {2 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/3_control.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module control
+** Warning: D:/cpu_risc_v/my_pipeline_project/3_control.v(94): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+
+Top level modules:
+	control
+
+} {} {}} D:/cpu/my_pipeline_project/4_ex.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/4_ex.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ex
+
+Top level modules:
+	ex
+
+} {} {}} D:/cpu/my_pipeline_project/adder.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/adder.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module adder
+
+Top level modules:
+	adder
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/5_data_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/5_data_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module data_mem
+
+Top level modules:
+	data_mem
+
+} {} {}} D:/cpu/my_pipeline_project/hazard_unit.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/hazard_unit.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module hazard_unit
+
+Top level modules:
+	hazard_unit
+
+} {} {}} D:/cpu/my_pipeline_project/my_pipeline_project.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/my_pipeline_project.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module my_pipeline_project
+
+Top level modules:
+	my_pipeline_project
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/soc.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/soc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module soc
+
+Top level modules:
+	soc
+
+} {} {}} D:/cpu/my_pipeline_project/dff_set.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/dff_set.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module dff_set
+
+Top level modules:
+	dff_set
+
+} {} {}} D:/cpu/my_pipeline_project/3_control.v {2 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/3_control.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module control
+** Warning: D:/cpu/my_pipeline_project/3_control.v(89): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+
+Top level modules:
+	control
+
+} {} {}} D:/cpu/my_pipeline_project/tb/tb.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/tb/tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}} D:/cpu/my_pipeline_project/3_imm_extend.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/3_imm_extend.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module imm_extend
+
+Top level modules:
+	imm_extend
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/4_ex.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/4_ex.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ex
+
+Top level modules:
+	ex
+
+} {} {}} D:/cpu/my_pipeline_project/soc.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/soc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module soc
+
+Top level modules:
+	soc
+
+} {} {}} D:/cpu/my_pipeline_project/2_inst_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/2_inst_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module inst_mem
+
+Top level modules:
+	inst_mem
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/5_data2regs.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/5_data2regs.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module data2regs
+
+Top level modules:
+	data2regs
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/4_ex2data_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ex2data_mem
+
+Top level modules:
+	ex2data_mem
+
+} {} {}} D:/cpu/my_pipeline_project/mux_2to1.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/mux_2to1.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module mux_2to1
+
+Top level modules:
+	mux_2to1
+
+} {} {}} D:/cpu/my_pipeline_project/pc_puls_4_unit.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/pc_puls_4_unit.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module pc_plus_4_unit
+
+Top level modules:
+	pc_plus_4_unit
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/2_fetch.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/2_fetch.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module fetch
+
+Top level modules:
+	fetch
+
+} {} {}} D:/cpu/my_pipeline_project/mux_4to1.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/mux_4to1.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module mux_4to1
+
+Top level modules:
+	mux_4to1
+
+} {} {}} D:/cpu/my_pipeline_project/5_data2regs.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/5_data2regs.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module data2regs
+
+Top level modules:
+	data2regs
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/3_imm_extend.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/3_imm_extend.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module imm_extend
+
+Top level modules:
+	imm_extend
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/3_decoder2execute.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module decoder2execute
+
+Top level modules:
+	decoder2execute
+
+} {} {}} D:/cpu/my_pipeline_project/4_ex2data_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/4_ex2data_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ex2data_mem
+
+Top level modules:
+	ex2data_mem
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/2_inst_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/2_inst_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module inst_mem
+
+Top level modules:
+	inst_mem
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/load_save_unit.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/load_save_unit.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module load_save_unit
+
+Top level modules:
+	load_save_unit
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/defines.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/defines.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+
+} {} {}} D:/cpu/my_pipeline_project/3_regs.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/3_regs.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module regs
+
+Top level modules:
+	regs
+
+} {} {}} D:/cpu/my_pipeline_project/2_fetch.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/2_fetch.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module fetch
+
+Top level modules:
+	fetch
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/mux_2to1.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/mux_2to1.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module mux_2to1
+
+Top level modules:
+	mux_2to1
+
+} {} {}} D:/cpu/my_pipeline_project/5_data_mem.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/5_data_mem.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module data_mem
+
+Top level modules:
+	data_mem
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/1_program_counter.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/1_program_counter.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module program_counter
+
+Top level modules:
+	program_counter
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/pc_puls_4_unit.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module pc_plus_4_unit
+
+Top level modules:
+	pc_plus_4_unit
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/adder.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/adder.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module adder
+
+Top level modules:
+	adder
+
+} {} {}} D:/cpu/my_pipeline_project/3_decoder2execute.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/3_decoder2execute.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module decoder2execute
+
+Top level modules:
+	decoder2execute
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/my_pipeline_project.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module my_pipeline_project
+
+Top level modules:
+	my_pipeline_project
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/mux_4to1.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/mux_4to1.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module mux_4to1
+
+Top level modules:
+	mux_4to1
+
+} {} {}} D:/cpu/my_pipeline_project/defines.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/defines.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+
+} {} {}} D:/cpu_risc_v/my_pipeline_project/hazard_unit.v {1 {vlog -work work -vopt -stats=none D:/cpu_risc_v/my_pipeline_project/hazard_unit.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module hazard_unit
+
+Top level modules:
+	hazard_unit
+
+} {} {}} D:/cpu/my_pipeline_project/1_program_counter.v {1 {vlog -work work -vopt -stats=none D:/cpu/my_pipeline_project/1_program_counter.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module program_counter
+
+Top level modules:
+	program_counter
+
+} {} {}}
